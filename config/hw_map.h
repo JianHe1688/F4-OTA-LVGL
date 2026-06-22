@@ -22,3 +22,9 @@ extern hal_uart_dev_t *HW_WIFI_UART;
 void HW_Init(void);
 
 #endif /* __HW_MAP_H */
+/*
+实例化对象--按照hal抽象层提供的函数实例,最后提供实例化对象的首地址来操作设备对象,并且按照hal提供的绑定函数模板实现出来即可
+
+
+
+*/

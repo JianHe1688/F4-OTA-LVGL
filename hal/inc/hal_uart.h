@@ -57,3 +57,14 @@ void hal_uart_set_debug_uart(hal_uart_dev_t *dev);
 void hal_uart_switch_debug_uart(hal_uart_dev_t *dev);
 
 #endif /* __HAL_UART_H */
+
+
+
+/*
+	给map提供构造对象的方法
+	--结构体类型的设备控制面板图纸---实例化对象
+	--将底层私有的方法绑定到map实例化的对象的控制面板上--绑定方法
+	--动态调整串口打印的调试串口
+
+
+*/

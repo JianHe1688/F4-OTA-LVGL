@@ -1,5 +1,5 @@
-#ifndef __TEST_HW_H
-#define __TEST_HW_H
+#ifndef __TEST_UART_HW_H
+#define __TEST_UART_HW_H
 
 #include "hal_uart.h"
 

@@ -176,3 +176,14 @@ void hal_uart_construct(hal_uart_dev_t *dev) {
 void hal_uart_switch_debug_uart(hal_uart_dev_t *dev) {
     hal_uart_set_debug_uart(dev);
 }
+
+
+/*	函数方法的实现
+私有函数:--只能通过该设备调用
+	配置寄存器
+	实现硬件级别的功能--发送和接收一个字节
+
+动态调整:公共接口或者依赖注入(解决无参的函数)
+	使用依赖注入+公共接口实现串口打印动态调整
+	绑定私有的收发函数到结构体	
+*/

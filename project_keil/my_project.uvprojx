@@ -336,7 +336,7 @@
               <MiscControls></MiscControls>
               <Define>USE_STDPERIPH_DRIVER, STM32F40_41xxx</Define>
               <Undefine></Undefine>
-              <IncludePath>..\app;..\core;..\bsp;..\hal\inc;..\hal\src\stm32f4;..\config;..\third_party\vendor\cmsis\core;..\third_party\vendor\cmsis\device\stm32f4;..\third_party\vendor\stm32f4_sdk\inc;..\third_party\vendor\stm32f4_sdk\inc;..\tests</IncludePath>
+              <IncludePath>..\app;..\core;..\bsp;..\hal\inc;..\hal\src\stm32f4;..\config;..\third_party\vendor\cmsis\core;..\third_party\vendor\cmsis\device\stm32f4;..\third_party\vendor\stm32f4_sdk\inc;..\third_party\vendor\stm32f4_sdk\inc;..\tests;..\bsp\esp8266</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -392,6 +392,28 @@
         </Group>
         <Group>
           <GroupName>Bsp</GroupName>
+          <Files>
+            <File>
+              <FileName>esp8266_port.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\bsp\esp8266\esp8266_port.h</FilePath>
+            </File>
+            <File>
+              <FileName>esp8266.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\bsp\esp8266\esp8266.h</FilePath>
+            </File>
+            <File>
+              <FileName>esp8266.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\bsp\esp8266\esp8266.c</FilePath>
+            </File>
+            <File>
+              <FileName>esp8266_port.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\bsp\esp8266\esp8266_port.c</FilePath>
+            </File>
+          </Files>
         </Group>
         <Group>
           <GroupName>HAL_F1</GroupName>
@@ -622,14 +644,24 @@
           <GroupName>Tests</GroupName>
           <Files>
             <File>
-              <FileName>test_hw.c</FileName>
+              <FileName>test_uart_hw.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\tests\test_hw.c</FilePath>
+              <FilePath>..\tests\test_uart_hw.c</FilePath>
             </File>
             <File>
-              <FileName>test_hw.h</FileName>
+              <FileName>test_uart_hw.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\tests\test_hw.h</FilePath>
+              <FilePath>..\tests\test_uart_hw.h</FilePath>
+            </File>
+            <File>
+              <FileName>test_esp8266.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\tests\test_esp8266.c</FilePath>
+            </File>
+            <File>
+              <FileName>test_esp8266.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\tests\test_esp8266.h</FilePath>
             </File>
           </Files>
         </Group>

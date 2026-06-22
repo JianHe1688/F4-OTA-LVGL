@@ -29,8 +29,8 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "stm32f4xx_it.h"
- 
-
+#include "esp8266_port.h"
+	
 /** @addtogroup Template_Project
   * @{
   */
@@ -141,7 +141,7 @@ void PendSV_Handler(void)
   */
 void SysTick_Handler(void)
 {
- 
+	esp8266_port_tick_inc();
 }
 
 /******************************************************************************/
